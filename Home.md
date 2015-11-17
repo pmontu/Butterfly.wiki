@@ -1,4 +1,4 @@
 Welcome to the Butterfly wiki!
 
 
-[[wiki/images/Screen Shot 2015-11-17 at 9.59.53 PM.png]]
+![](https://github.com/pmontu/Butterfly/blob/master/wiki/images/Screen%20Shot%202015-11-17%20at%209.59.53%20PM.png)
